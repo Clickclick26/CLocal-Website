@@ -77,7 +77,7 @@
       <a href="partners.html">Partners</a>
       <a href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Dsite" rel="noopener">Get the app</a>
     </nav>
-    <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Dsite" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Dsite" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="play-badge app-store-badge" href="https://apps.apple.com/gb/app/clocal/id6813539437" rel="noopener" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
   </header>
   <main class="role-page-main">
     <div class="role-hero">
@@ -91,7 +91,7 @@
       <h2>Video from here</h2>
       <p>A neighbour films a spot. You watch it. That is the product.</p>
       <h2>Join</h2>
-      <p>South and East Belfast. Live on Android and free to download.</p>
+      <p>South and East Belfast. Live on iPhone and Android, free to download.</p>
       <h2>More nearby</h2>
       <ul>
           <li><a href="things-to-do-south-belfast.html">Things to do in South Belfast.</a></li>
@@ -106,10 +106,9 @@
     </p>
     <div class="role-waitlist-wrap" id="join">
       <div class="hero-waitlist">
-        <h2 class="hero-form-title">CLocal is live on Android</h2>
-        <p class="hero-form-lead">Free to download on Google Play. Signing up takes about a minute.</p>
-        <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Dsite" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
-        <p class="hero-note">iPhone: coming soon.</p>
+        <h2 class="hero-form-title">CLocal is live on iPhone and Android</h2>
+        <p class="hero-form-lead">Free on the App Store and Google Play. Signing up takes about a minute.</p>
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Dsite" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="play-badge app-store-badge" href="https://apps.apple.com/gb/app/clocal/id6813539437" rel="noopener" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
       </div>
     </div>
   </main>
@@ -131,5 +130,6 @@
     <p>© <span id="year"></span> CLocal. All rights reserved.</p>
   </footer>
   <script src="script.js"></script>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent)){document.documentElement.classList.add("ios");document.querySelectorAll('a[href*="play.google.com"]:not(.play-badge)').forEach(function(a){a.href="https://apps.apple.com/gb/app/clocal/id6813539437";});}</script>
 </body>
 </html>

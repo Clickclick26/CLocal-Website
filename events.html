@@ -35,18 +35,6 @@
     {
       "@type": "ListItem",
       "position": 1,
-      "url": "https://clocal.co.uk/event-cheese-by-fayre-open-night-52ea65.html",
-      "name": "Cheese by Fayre Open Night"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "url": "https://clocal.co.uk/event-a-very-merry-reloved-christmas-market-e83edb.html",
-      "name": "A Very Merry ReLoved Christmas Market"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
       "url": "https://clocal.co.uk/event-the-drive-in-cinema-belfast-9e65bd.html",
       "name": "The Drive-In Cinema Belfast"
     }
@@ -69,7 +57,7 @@
       <a href="partners.html">Partners</a>
       <a href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Devents" rel="noopener">Get the app</a>
     </nav>
-    <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Devents" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Devents" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="play-badge app-store-badge" href="https://apps.apple.com/gb/app/clocal/id6813539437" rel="noopener" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
   </header>
 
   <main class="role-page-main">
@@ -82,21 +70,15 @@
     <div class="guide-prose">
       <h2>Belfast</h2>
       <ul>
-        <li><a href="event-a-very-merry-reloved-christmas-market-e83edb.html"><strong>A Very Merry ReLoved Christmas Market</strong></a><br />Friday 4 December, 1pm to 6pm · HALT, Belfast</li>
         <li><a href="event-the-drive-in-cinema-belfast-9e65bd.html"><strong>The Drive-In Cinema Belfast</strong></a><br />Friday 11 December to Wednesday 30 December · Boucher Playing Fields, Boucher Road, Belfast</li>
-      </ul>
-      <h2>Holywood</h2>
-      <ul>
-        <li><a href="event-cheese-by-fayre-open-night-52ea65.html"><strong>Cheese by Fayre Open Night</strong></a><br />Wednesday 2 December, 5pm to 7pm · Corries &amp; Knotts, Holywood</li>
       </ul>
     </div>
 
     <div class="role-waitlist-wrap" id="join">
       <div class="hero-waitlist">
-        <h2 class="hero-form-title">CLocal is live on Android</h2>
-        <p class="hero-form-lead">Free to download on Google Play. Say you are going and keep track of what is on near you.</p>
-        <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Devents" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
-        <p class="hero-note">Apple iOS: coming soon.</p>
+        <h2 class="hero-form-title">CLocal is live on iPhone and Android</h2>
+        <p class="hero-form-lead">Free on the App Store and Google Play. Say you are going and keep track of what is on near you.</p>
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=app.clocal.mobile&amp;referrer=utm_source%3Dclocal_co_uk%26utm_medium%3Devents" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="play-badge app-store-badge" href="https://apps.apple.com/gb/app/clocal/id6813539437" rel="noopener" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
       </div>
     </div>
   </main>
@@ -119,5 +101,6 @@
   </footer>
 
   <script src="script.js"></script>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent)){document.documentElement.classList.add("ios");document.querySelectorAll('a[href*="play.google.com"]:not(.play-badge)').forEach(function(a){a.href="https://apps.apple.com/gb/app/clocal/id6813539437";});}</script>
 </body>
 </html>

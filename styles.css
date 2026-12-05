@@ -2618,3 +2618,17 @@ header .web-app-btn { flex-shrink: 0; margin-left: 0; }
   .app-shots { justify-content: center; overflow-x: visible; }
   .app-shots img { width: 170px; }
 }
+
+/* App Store badge, sits beside the Google Play one (5 Dec 2026, iOS live) */
+.play-badge + .play-badge { margin-left: 10px; }
+.play-badge + .play-badge + .web-app-btn { margin-left: 10px; }
+@media (max-width: 600px) {
+  header .play-badge img { height: 34px; }
+  header .play-badge + .play-badge { margin-left: 6px; }
+}
+/* Small phones: one store badge in the header, the one for this phone (html.ios set by the page script) */
+@media (max-width: 480px) {
+  header .app-store-badge { display: none; }
+  .ios header .play-badge { display: none; }
+  .ios header .app-store-badge { display: inline-block; margin-left: 0; }
+}
