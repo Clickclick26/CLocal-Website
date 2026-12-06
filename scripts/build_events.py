@@ -208,7 +208,7 @@ NAV = f"""<body>
       <a href="partners.html">Partners</a>
       <a href="{PLAY}" rel="noopener">Get the app</a>
     </nav>
-    <a class="play-badge" href="{PLAY}" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="play-badge app-store-badge" href="https://apps.apple.com/gb/app/clocal/id6813539437" rel="noopener" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
+    <a class="play-badge" href="{PLAY}" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="play-badge app-store-badge" href="https://apps.apple.com/app/apple-store/id6813539437?pt=129479262&amp;mt=8&amp;ct=website" rel="noopener" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
   </header>
 """
 
@@ -231,7 +231,7 @@ FOOT = """
   </footer>
 
   <script src="script.js"></script>
-<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent)){document.documentElement.classList.add("ios");document.querySelectorAll('a[href*="play.google.com"]:not(.play-badge)').forEach(function(a){a.href="https://apps.apple.com/gb/app/clocal/id6813539437";});}</script>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent)){document.documentElement.classList.add("ios");document.querySelectorAll('a[href*="play.google.com"]:not(.play-badge)').forEach(function(a){a.href="https://apps.apple.com/app/apple-store/id6813539437?pt=129479262&mt=8&ct=website";});}</script>
 </body>
 </html>
 """
@@ -240,7 +240,7 @@ GET_THE_APP = f"""    <div class="role-waitlist-wrap" id="join">
       <div class="hero-waitlist">
         <h2 class="hero-form-title">CLocal is live on iPhone and Android</h2>
         <p class="hero-form-lead">Free on the App Store and Google Play. Say you are going and keep track of what is on near you.</p>
-        <a class="play-badge" href="{PLAY}" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="play-badge app-store-badge" href="https://apps.apple.com/gb/app/clocal/id6813539437" rel="noopener" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
+        <a class="play-badge" href="{PLAY}" rel="noopener" aria-label="Get it on Google Play"><img src="assets/google-play-badge.svg" alt="Get it on Google Play" width="180" height="54" /></a><a class="play-badge app-store-badge" href="https://apps.apple.com/app/apple-store/id6813539437?pt=129479262&amp;mt=8&amp;ct=website" rel="noopener" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" /></a><a class="web-app-btn" href="https://www.clocal.app/" rel="noopener">Open the web app</a>
       </div>
     </div>
 """
