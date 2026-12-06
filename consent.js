@@ -40,7 +40,7 @@
      only which roles were ticked, whether a postcode was given, and the
      campaign tags. Session recording stays off; Clarity already does
      that job. */
-  var POSTHOG_KEY = "phc_BnLwDfTazgmgevJCQZnWebz47CLmKTmZHF7DGmnfzZ73";
+  var POSTHOG_KEY = "phc_ra5zeVnU2qgPhu42vpRBd5bWbJznwjMM2kCNsvJ3oizB";
   var POSTHOG_HOST = "https://eu.i.posthog.com";
 
   /* Which version of the site a recording is of.
@@ -144,7 +144,7 @@
       disable_session_recording: true,
     });
     // Same version stamp as Clarity, so funnels can be split by page design.
-    try { window.posthog.register({ site_version: SITE_VERSION }); } catch (e) {}
+    try { window.posthog.register({ site_version: SITE_VERSION, platform: "web", app_surface: "landing" }); } catch (e) {}
   }
 
   function startTracking() {
