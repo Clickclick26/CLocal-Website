@@ -31,6 +31,39 @@ document.getElementById("year").textContent = new Date().getFullYear();
   }
 })();
 
+// Per-channel download tracking. A visitor who arrived on a tagged link (the
+// TikTok bio, an email, a story) has their source stashed above. When the page
+// has loaded, point the App Store and Google Play buttons at that source, so
+// App Store Connect (ct=) and Play Console (utm) show which channel brought
+// the install. Untagged visitors keep ct=website. Runs on load because an
+// inline script at the bottom of each page also touches the store links.
+window.addEventListener("load", () => {
+  try {
+    const raw = sessionStorage.getItem("clocal_utm");
+    if (!raw) return;
+    const utm = JSON.parse(raw);
+    const clean = (v) => String(v || "").toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+    const source = clean(utm.utm_source);
+    if (!source) return;
+    const medium = clean(utm.utm_medium);
+    const campaign = clean(utm.utm_campaign);
+    const ct = (medium ? source + "-" + medium : source).slice(0, 30);
+    document.querySelectorAll('a[href*="apps.apple.com"]').forEach((a) => {
+      const u = new URL(a.href);
+      u.searchParams.set("ct", ct);
+      a.href = u.toString();
+    });
+    const referrer = "utm_source=" + source + "&utm_medium=" + (medium || "site") + "&utm_campaign=" + (campaign || "web");
+    document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach((a) => {
+      const u = new URL(a.href);
+      u.searchParams.set("referrer", referrer);
+      a.href = u.toString();
+    });
+  } catch {
+    // Never break the page over attribution.
+  }
+});
+
 const revealEls = document.querySelectorAll(
   ".quote, .step-card, .benefit-grid article, .who-card"
 );
